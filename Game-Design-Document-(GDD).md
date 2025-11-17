@@ -15,6 +15,4 @@ This document outlines the core vision for *Lullaby Down Below*.
 *(See full GDD for details on levels, story, etc.)*
 
 ### Planned Next Steps
-* **New Threats (THE HUMAN!):** The ultimate horror
-* **Sound Design:** Add atmospheric music and sound effects
 * **Additional Mechanics:** More environmental hazards and power-ups
